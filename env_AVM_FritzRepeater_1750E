@@ -1,0 +1,20 @@
+#
+# FritzRepeater 1750E
+#
+OPENWRT_VERSION="24.10.2"
+
+DOWNLOAD_URL="https://downloads.openwrt.org/releases/${OPENWRT_VERSION}/targets/ath79/generic/"
+SHASUMS_FILE="sha256sums_AVM_FritzRepeater_1750E"
+
+IMAGEBUILDER_FILE_NAME="openwrt-imagebuilder-${OPENWRT_VERSION}-ath79-generic.Linux-x86_64.tar.zst"
+
+# needs hardcoded OpenWRT version
+IMAGEBUILDER_DIR_NAME=openwrt-imagebuilder-24.10.2-ath79-generic.Linux-x86_64
+
+#
+#
+PACKAGE_LIST=Packages_AVM_FritzRepeater_1750E.txt
+PATH_TO_IMAGE_TMP=target-mips_24kc_musl/linux-ath79_generic/tmp/
+PROFILE=avm_fritz1750e
+DISABLED_SERVICES="dnsmasq firewall odhcpd"
+FILES=files
