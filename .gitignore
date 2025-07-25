@@ -8,6 +8,7 @@ openwrt-imagebuilder-*.Linux-x86_64.tar.zst
 # sha256sums files
 sha256sums_eap245v3
 sha256sums_wrt1900acs
+sha256sums_AVM_FritzRepeater_1750E
 sha256sums_Mikrotik_wAP_AC
 sha256sums_FritzBox_7490
 sha256sums_FritzBox_7490_Micron
@@ -30,6 +31,12 @@ openwrt*ipq40xx-mikrotik-mikrotik_wap-ac-squashfs-sysupgrade.bin.sha256sum
 openwrt*ipq40xx-mikrotik-mikrotik_wap-ac-squashfs-sysupgrade.bin.sha256
 openwrt*ipq40xx-mikrotik-mikrotik_wap-ac-squashfs-sysupgrade.bin.sig
 openwrt*ipq40xx-mikrotik-mikrotik_wap-ac-squashfs-sysupgrade.bin.ucert
+# image files for AVM_FritzRepeater_1750E
+openwrt*ath79-generic-avm_fritz1750e-squashfs-sysupgrade.bin
+openwrt*ath79-generic-avm_fritz1750e-squashfs-sysupgrade.bin.sha256sum
+openwrt*ath79-generic-avm_fritz1750e-squashfs-sysupgrade.bin.sha256
+openwrt*ath79-generic-avm_fritz1750e-squashfs-sysupgrade.bin.sig
+openwrt*ath79-generic-avm_fritz1750e-squashfs-sysupgrade.bin.ucert
 # image files for FritzBox 7490
 openwrt*lantiq-xrx200-avm_fritz7490-squashfs-sysupgrade.bin
 openwrt*lantiq-xrx200-avm_fritz7490-squashfs-sysupgrade.bin.sha256sum
