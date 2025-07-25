@@ -20,7 +20,6 @@ busybox
 ca-bundle
 curl
 diffutils
-dnsmasq
 dropbear
 fritz-tffs
 fstools
