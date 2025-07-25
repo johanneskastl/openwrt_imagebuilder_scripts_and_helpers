@@ -13,6 +13,9 @@ wrt1900acs :
 mikrotik_wap_ac :
 	./download_and_build.sh env_Mikrotik_wAP_AC
 
+avm_fritzrepeater_1750e :
+	./download_and_build.sh env_AVM_FritzRepeater_1750E
+
 fritzbox_7490 :
 	./download_and_build.sh env_FritzBox_7490
 
@@ -29,6 +32,9 @@ clean_wrt1900acs :
 
 clean_mikrotik_wap_ac :
 	rm -vrf sha256sums_Mikrotik_wAP_AC openwrt-imagebuilder*ipq40xx-mikrotik.Linux-x86_64.tar.* openwrt-imagebuilder*ipq40xx-mikrotik.Linux-x86_64/
+
+clean_avm_fritzrepeater_1750e :
+	rm -vrf sha256sums_AVM_FritzRepeater_1750E openwrt-imagebuilder*lantiq-xrx200.Linux-x86_64.tar.* openwrt-imagebuilder*lantiq-xrx200.Linux-x86_64/
 
 clean_fritzbox_7490 :
 	rm -vrf sha256sums_FritzBox_7490 openwrt-imagebuilder*lantiq-xrx200.Linux-x86_64.tar.* openwrt-imagebuilder*lantiq-xrx200.Linux-x86_64/
