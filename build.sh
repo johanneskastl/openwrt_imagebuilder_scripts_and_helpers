@@ -57,6 +57,7 @@ cd ..
 
 for file in *squashfs-sysupgrade.bin
 do
+    [ -e "${file}" ] || continue
     echo "Checksum for ${file}"
     [ -e "${file}.sha256" ] || sha256sum "${file}" > "${file}.sha256"
 done
