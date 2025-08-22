@@ -30,7 +30,6 @@ busybox
 diffutils
 dropbear
 luci
-luci-app-attendedsysupgrade
 luci-app-opkg
 luci-base
 luci-mod-admin-full
