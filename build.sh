@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 [ -z "${PROFILE}" ] && {
     echo "PROFILE is not defined..."
     exit 3
