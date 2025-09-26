@@ -63,7 +63,6 @@ python3-base
 python3-ctypes
 python3-decimal
 python3-logging
-python3-multiprocessing
 python3-urllib
 rsync
 screen
