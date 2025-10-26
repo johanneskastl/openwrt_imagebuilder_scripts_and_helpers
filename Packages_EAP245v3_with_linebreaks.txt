@@ -29,10 +29,8 @@
 -ppp-mod-pppoe
 ath10k-firmware-qca99x0-ct
 base-files
-bash
 busybox
 ca-bundle
-diffutils
 dropbear
 fstools
 kernel
@@ -62,6 +60,7 @@ procd-ujail
 python3-base
 python3-ctypes
 python3-decimal
+python3-idna
 python3-logging
 python3-urllib
 rsync
