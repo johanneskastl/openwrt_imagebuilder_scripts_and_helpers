@@ -23,7 +23,7 @@ fritzbox_7490 :
 fritzbox_7490_micron :
 	./download_and_build.sh env_FritzBox_7490_Micron
 
-clean : clean_eap245v3 clean_wrt1900acs clean_mikrotik_wap_ac clean_fritzbox_7490 clean_fritzbox_7490_micron
+clean : clean_eap245v3 clean_wrt1900acs clean_mikrotik_wap_ac clean_avm_fritzrepeater_1750e clean_fritzbox_7490 clean_fritzbox_7490_micron
 
 clean_eap245v3 :
 	rm -vrf sha256sums_eap245v3 openwrt-imagebuilder-*ath79-generic.Linux-x86_64.tar.* openwrt-imagebuilder*ath79-generic.Linux-x86_64/
