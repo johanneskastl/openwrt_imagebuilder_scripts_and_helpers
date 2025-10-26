@@ -2,6 +2,7 @@ all : clean container eap245v3 wrt1900acs mikrotik_wap_ac fritzbox_7490 fritzbox
 
 container :
 	podman image rm johanneskastl/openwrt-imagebuilder:alpine-latest || true
+	podman image rm docker.io/alpine:latest || true
 	podman build -t johanneskastl/openwrt-imagebuilder:alpine-latest .
 
 eap245v3 :
