@@ -51,6 +51,7 @@ opkg
 procd-ujail
 python3-ctypes
 python3-decimal
+python3-idna
 python3-light
 python3-logging
 python3-multiprocessing
