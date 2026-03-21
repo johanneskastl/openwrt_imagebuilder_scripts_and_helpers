@@ -1,9 +1,12 @@
 -kmod-ppp
 -kmod-pppoe
 -kmod-pppox
+-luci-app-opkg
 -luci-proto-ppp
+-opkg
 -ppp
 -ppp-mod-pppoe
+apk-mbedtls
 base-files
 bash
 busybox
@@ -21,6 +24,7 @@ firewall4
 fstools
 getrandom
 iwinfo
+kmod-dsa-mv88e6xxx
 kmod-gpio-button-hotplug
 kmod-mwlwifi
 kmod-nft-offload
@@ -34,7 +38,6 @@ luci-app-advanced-reboot
 luci-app-attendedsysupgrade
 luci-app-ddns
 luci-app-firewall
-luci-app-opkg
 luci-base
 luci-mod-admin-full
 luci-mod-network
@@ -54,7 +57,6 @@ openssh-keygen
 openssh-server-pam
 openssh-sftp-server
 openwrt-keyring
-opkg
 procd
 procd-seccomp
 procd-ujail
