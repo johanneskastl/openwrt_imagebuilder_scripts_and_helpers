@@ -20,6 +20,7 @@
 -kmod-pppox
 -libnftnl
 -luci-app-firewall
+-luci-app-opkg
 -luci-proto-ppp
 -nftables
 -nftables-json
@@ -27,6 +28,7 @@
 -odhcpd-ipv6only
 -ppp
 -ppp-mod-pppoe
+apk-mbedtls
 ath10k-firmware-qca99x0-ct
 base-files
 busybox
@@ -42,7 +44,6 @@ libgcc
 libustream-mbedtls
 logd
 luci
-luci-app-opkg
 luci-base
 luci-mod-admin-full
 luci-mod-network
@@ -55,14 +56,7 @@ mtd
 netifd
 openssh-server-pam
 openssh-sftp-server
-opkg
 procd-ujail
-python3-base
-python3-ctypes
-python3-decimal
-python3-idna
-python3-logging
-python3-urllib
 rsync
 screen
 shadow-common
