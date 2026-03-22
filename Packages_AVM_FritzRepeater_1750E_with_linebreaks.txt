@@ -24,10 +24,12 @@
 -luci-proto-ppp
 -nftables
 -nftables-json
+-opkg
 -odhcp6c
 -odhcpd-ipv6only
 -ppp
 -ppp-mod-pppoe
+-swconfig
 apk-mbedtls
 ath10k-firmware-qca988x-ct
 base-files
@@ -76,7 +78,6 @@ shadow-groupmod
 shadow-useradd
 shadow-usermod
 sudo
-swconfig
 uboot-envtools
 uci
 uclient-fetch
