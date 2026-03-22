@@ -36,12 +36,10 @@ base-files
 bash
 busybox
 ca-bundle
-curl
 diffutils
 dropbear
 fritz-tffs
 fstools
-getrandom
 kmod-ath10k-ct-smallbuffers
 kmod-ath9k
 kmod-gpio-button-hotplug
@@ -68,7 +66,6 @@ python3-decimal
 python3-idna
 python3-light
 python3-logging
-python3-multiprocessing
 python3-urllib
 rssileds
 rsync
