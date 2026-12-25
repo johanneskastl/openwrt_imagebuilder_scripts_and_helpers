@@ -1,5 +1,6 @@
 #
 .stfolder/
+.stignore
 
 #
 openwrt-imagebuilder-*.Linux-x86_64/
